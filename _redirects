@@ -2,3 +2,17 @@
 /areas/charlottesville       https://rivannahomecleaning.com/ 301
 /areas/charlottesville/      https://rivannahomecleaning.com/ 301
 /areas/charlottesville.html  https://rivannahomecleaning.com/ 301
+
+# Services dropped Dec 2026: send old URLs to the closest live service.
+/services/carpet                    https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/carpet/                   https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/carpet.html               https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/upholstery                https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/upholstery/               https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/upholstery.html           https://rivannahomecleaning.com/services/deep-cleaning 301
+/services/janitorial                https://rivannahomecleaning.com/services/office 301
+/services/janitorial/               https://rivannahomecleaning.com/services/office 301
+/services/janitorial.html           https://rivannahomecleaning.com/services/office 301
+/services/commercial                https://rivannahomecleaning.com/services/office 301
+/services/commercial/               https://rivannahomecleaning.com/services/office 301
+/services/commercial.html           https://rivannahomecleaning.com/services/office 301

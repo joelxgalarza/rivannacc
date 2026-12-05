@@ -19,7 +19,7 @@ python3 -m http.server 8000
 ```
 rivanna-site/
   index.html              Home
-  services.html            All 12 services (overview + anchored detail sections)
+  services.html            All 8 services (overview + anchored detail sections)
   service-areas.html       Full service-area list + map
   about.html                Company story, values, team, guarantee
   reviews.html               Full reviews grid
@@ -35,7 +35,7 @@ rivanna-site/
   areas/                      29 individual service-area advertorial/SEO pages (one per
                               neighborhood/town in service-areas.html), each with unique
                               local copy, a local FAQ, featured services, and its own CTA
-  services/                   12 individual service detail pages (one per service on the
+  services/                   8 individual service detail pages (one per service on the
                               services.html hub), each with full copy, FAQs, related
                               services, and area links
   README.md                   This file
@@ -59,7 +59,7 @@ rivanna-site/
 - Service-area names on the homepage and `service-areas.html` are now links to their
   individual `areas/<slug>.html` pages instead of plain text chips.
 - Service areas are a single A-to-Z list (no tiers, no drive-time claims). The navbar
-  carries hover dropdowns (tap-to-expand on mobile) listing all 12 services and all
+  carries hover dropdowns (tap-to-expand on mobile) listing all 8 services and all
   29 service areas.
 
 ## Individual service-area pages (`areas/`)
@@ -77,7 +77,7 @@ location-specific CTA). One page per neighborhood/town listed in `service-areas.
 - A short local FAQ (2 questions) and a "nearby areas we serve" cross-link block.
 
 Before launch:
-- [ ] Add a `sitemap.xml` covering all pages, including the 29 area and 12 service pages, and a
+- [ ] Add a `sitemap.xml` covering all pages, including the 29 area and 8 service pages, and a
       `robots.txt` pointing to it. Neither exists yet.
 - [ ] Consider Service/LocalBusiness structured data per area page once real contact
       details are finalized (not added yet).

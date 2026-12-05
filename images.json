@@ -1,5 +1,5 @@
 {
-  "_note": "Real Rivanna job photos are self-hosted under assets/images/. Paths are relative to the site root. Team portraits were removed because there are no real staff photos. Carpet and upholstery still use generic stock with no faces, kept so those layouts still have a photo. Post-construction, janitorial, office, and commercial used stock photos of people, so those slots now use brand-mark.svg until a real job photo exists. The homepage before/after section uses the raw before-kitchen and after-kitchen pair. ba-split-kitchen, ba-split-jet-tub, and accent-shower-detail are self-hosted and not placed in a page. accent-cooktop was not published because a face is reflected in the microwave door.",
+  "_note": "Real Rivanna job photos are self-hosted under assets/images/. Paths are relative to the site root. Team portraits were removed because there are no real staff photos. Carpet, upholstery, janitorial and commercial pages were removed in Dec 2026, along with their images. Post-construction and office used stock photos of people, so those slots now use brand-mark.svg until a real job photo exists. The homepage before/after section uses the raw before-kitchen and after-kitchen pair. ba-split-kitchen, ba-split-jet-tub, and accent-shower-detail are self-hosted and not placed in a page. accent-cooktop was not published because a face is reflected in the microwave door.",
   "hero": {
     "url": "assets/images/hero.jpg",
     "alt": "White kitchen with granite counters, white cabinets, and a wood-look floor after cleaning"
@@ -44,27 +44,11 @@
     "url": "assets/images/service-home-organization.jpg",
     "alt": "Living room with chairs, a bookcase, and folded quilts arranged on open shelves"
   },
-  "service-carpet": {
-    "url": "assets/images/service-carpet.png",
-    "alt": "Carpet cleaning wand on a beige carpet"
-  },
-  "service-upholstery": {
-    "url": "assets/images/service-upholstery.png",
-    "alt": "Upholstery tool cleaning a light gray sofa"
-  },
   "service-post-construction": {
     "url": "assets/images/brand-mark.svg",
     "alt": "Rivanna Home Cleaning"
   },
-  "service-janitorial": {
-    "url": "assets/images/brand-mark.svg",
-    "alt": "Rivanna Home Cleaning"
-  },
   "service-office": {
-    "url": "assets/images/brand-mark.svg",
-    "alt": "Rivanna Home Cleaning"
-  },
-  "service-commercial": {
     "url": "assets/images/brand-mark.svg",
     "alt": "Rivanna Home Cleaning"
   },
