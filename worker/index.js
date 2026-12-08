@@ -138,9 +138,58 @@ function methodNotAllowed() {
   });
 }
 
+import voucherHtml from "./voucher.html";
+import { isVoucherHost, voucherPathKind, VOUCHER_ROBOTS, NOINDEX } from "./voucher-host.js";
+
+function withNoindex(response) {
+  const headers = new Headers(response.headers);
+  headers.set("X-Robots-Tag", NOINDEX);
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers: headers
+  });
+}
+
+function voucherResponse(request, env) {
+  const url = new URL(request.url);
+  const kind = voucherPathKind(url.pathname);
+  if (kind === "robots") {
+    return new Response(VOUCHER_ROBOTS, {
+      headers: {
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-Robots-Tag": NOINDEX,
+        "Cache-Control": "public, max-age=300"
+      }
+    });
+  }
+  if (kind === "page") {
+    return new Response(voucherHtml, {
+      headers: {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Robots-Tag": NOINDEX,
+        "Cache-Control": "public, max-age=0, must-revalidate"
+      }
+    });
+  }
+  if (kind === "asset") {
+    return env.ASSETS.fetch(request).then(withNoindex);
+  }
+  return new Response(null, {
+    status: 302,
+    headers: {
+      Location: "/",
+      "X-Robots-Tag": NOINDEX
+    }
+  });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (isVoucherHost(url.hostname)) {
+      return voucherResponse(request, env);
+    }
     if (url.pathname === "/api/survey" || url.pathname === "/api/survey/") {
       if (request.method !== "POST") return methodNotAllowed();
       return handleSurvey({ request: request, env: env });
