@@ -140,6 +140,7 @@ function methodNotAllowed() {
 
 import voucherHtml from "./voucher.html";
 import { isVoucherHost, voucherReply, NOINDEX } from "./voucher-host.js";
+import { isContactCard, withContactCardHeaders } from "./contact-card.js";
 
 const LANDER_HTML = {
   "voucher.html": voucherHtml,
@@ -169,6 +170,11 @@ export default {
     }
     if (url.pathname.startsWith("/api/")) {
       return new Response("Not found", { status: 404 });
+    }
+    if (isContactCard(url.pathname)) {
+      const asset = await env.ASSETS.fetch(request);
+      if (!asset.ok) return asset;
+      return withContactCardHeaders(asset);
     }
     return env.ASSETS.fetch(request);
   }
