@@ -1,2 +1,6 @@
 /assets/rivanna-home-cleaning.vcf
   Content-Type: text/vcard; charset=utf-8
+
+/contact.vcf
+  Content-Type: text/vcard; charset=utf-8
+  Content-Disposition: attachment; filename="rivanna-home-cleaning.vcf"
